@@ -1,67 +1,86 @@
-Digital Image Processing (DIP)
 
-This repository contains all five assignments of my Digital Image Processing (DIP) course. These assignments are implemented using Python and Jupyter Notebook.
-The repository covers fundamental image processing techniques, including color model conversion, image transformations, histogram analysis, spatial filtering, frequency domain processing, and image enhancement.
-The main purpose of these assignments is to understand the theoretical concepts of Digital Image Processing and apply them through practical implementation.
+# Digital Image Processing (DIP) –  Assignment
 
-## Technologies & Tools
+This repository contains all six assignments of the Digital Image Processing (DIP) course.
 
-- Python
+All assignments are implemented using Python and Jupyter Notebook. These assignments cover basic image processing, image enhancement, spatial filtering, frequency-domain processing, noise reduction, and image restoration.
+
+## Technologies and Libraries
+
+- Python 3
 - Jupyter Notebook
 - NumPy
 - Matplotlib
-- OpenCV
 - Pillow (PIL)
-- Visual Studio Code
+- OpenCV
 
-## Assignment Details
 
-### Assignment 1: Basic Image Processing and Transformations
+# Assignment 1: Basic Image Processing and Transformations
 
-Topics covered:
+### Topics
 
 - 1.1 Color Model Conversion
 - 1.2 Affine Transformation
 - 1.3 Spatial Interpolation
 
-### Assignment 2: Image Enhancement and Transformations
+# Assignment 2: Image Enhancement and Transformations
 
-Topics covered:
+### Topics
 
 - 2.1 Linear Transformation
 - 2.2 Gamma Correction
 - 2.3 Image Thresholding
 - 2.4 Bit-Plane Slicing
 
-### Assignment 3: Global Enhancement
+# Assignment 3: Global Enhancement
 
-Topics covered:
+### Topics
 
 - 3.1 Histogram Generation
 - 3.2 Normalized Histogram
-- 3.3 CDF Generation (Cumulative Distribution Function)
+- 3.3 CDF Generation
 - 3.4 Histogram Equalization
 
-### Assignment 4: Spatial Filtering
+# Assignment 4: Spatial Filtering
 
-Topics covered:
+### Topics
 
-- 4.1 Spatial Filtering – Correlation Using Different Image Kernels
-- 4.2 Unsharp Masking (Three Steps)
+- 4.1 Spatial Filtering – Correlation Using Image Kernels
+- 4.2 Unsharp Masking
 
-### Assignment 5: Frequency Domain Processing
+# Assignment 5: Frequency-Domain Processing
 
-Topics covered:
+### Topics
 
 - 5.1 Spatial Domain to Frequency Domain
-- 5.2 Frequency Domain 3D Plot
+- 5.2 Frequency-Domain 3D Plot
 - 5.3 Magnitude and Phase Exchange Between Two Images
 - 5.4 Low-Pass Filtering
 - 5.5 High-Pass Filtering
 
-## Project Structure
+# Assignment 6: Noise Processing and Image Restoration
 
-```text
+### 6.1 Add Common Noises to an Image
+
+- Gaussian Noise
+- Salt and Pepper Noise
+
+### 6.2 Apply Noise Reduction Filters
+
+- Arithmetic Mean Filter
+- Geometric Mean Filter
+- Median Filter
+
+### 6.3 Inverse Filtering (With and Without Noise)
+
+- Image Blurring
+- Inverse Filtering Without Noise
+- Inverse Filtering With Noise
+
+
+## Repository Structure
+
+text
 Digital-Image-Processing/
 │
 ├── Assignment 1/
@@ -97,43 +116,51 @@ Digital-Image-Processing/
 │   ├── 5_5_High_Pass_Filtering.ipynb
 │   └── readme.md
 │
+├── Assignment 6/
+│   ├── 6_1_Add_Common_Noises.ipynb
+│   ├── 6_2_Noise_Reduction_Filters.ipynb
+│   ├── 6_3_Inverse_Filtering.ipynb
+│   ├── image1.jpg
+│   └── readme.md
+│
 └── README.md
+
 ```
+
+---
 
 ## Installation
 
-Install Python and Jupyter Notebook first.
+Install Python 3 and Jupyter Notebook.
 
-Install the required libraries:
+Install the required libraries using:
 
-```bash
+bash
 pip install numpy matplotlib pillow opencv-python jupyter
-```
+
 
 ## How to Run
 
 1. Clone or download this repository.
 2. Open the project folder in Visual Studio Code.
 3. Install the required Python libraries.
-4. Open any `.ipynb` file.
-5. Select the Python kernel.
-6. Run the notebook cells one by one.
-7. Check the generated images, graphs, and results.
+4. Open the desired Jupyter Notebook file.
+5. Select a Python 3 kernel.
+6. Keep the required input images in the correct folder.
+7. Run all cells from top to bottom.
 
 ## Learning Outcomes
 
-By completing these assignments, I gained practical knowledge of:
+Through these assignments, I learned:
 
 - Color models and image representation.
-- Image transformation techniques.
-- Linear and non-linear image enhancement.
-- Histogram generation and equalization.
-- Spatial filtering and correlation.
-- Image sharpening using Unsharp Masking.
-- Fourier Transform and frequency domain analysis.
-- Low-pass and high-pass filtering.
-- Practical implementation of DIP algorithms using Python.
+- Geometric and intensity transformations.
+- Image histogram analysis.
+- Global image enhancement techniques.
+- Spatial filtering and image sharpening.
+- Fourier Transform and frequency-domain processing.
+- Different types of image noise.
+- Noise reduction using spatial filters.
+- Image restoration using inverse filtering.
 
-## Purpose
 
-This repository is maintained for academic learning, practical implementation, and documentation of Digital Image Processing course assignments.
