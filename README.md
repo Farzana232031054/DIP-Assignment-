@@ -164,7 +164,3 @@ Through these assignments, I learned:
 - Different types of image noise.
 - Noise reduction using spatial filters.
 - Image restoration using inverse filtering.
-
----
-
-This repository is created for academic learning and practical implementation of Digital Image Processing concepts.
