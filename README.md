@@ -165,14 +165,6 @@ Through these assignments, I learned:
 - Noise reduction using spatial filters.
 - Image restoration using inverse filtering.
 
-## Author
-
-**Name:** Your Name
-
-**Department:** Computer Science and Engineering (CSE)
-
-**Course:** Digital Image Processing (DIP)
-
 ---
 
 This repository is created for academic learning and practical implementation of Digital Image Processing concepts.
