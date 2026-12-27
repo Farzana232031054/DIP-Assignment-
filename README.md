@@ -1,5 +1,5 @@
 
-# Digital Image Processing (DIP) –  Assignment
+# Digital Image Processing (DIP) – Course Assignments
 
 This repository contains all six assignments of the Digital Image Processing (DIP) course.
 
@@ -14,6 +14,7 @@ All assignments are implemented using Python and Jupyter Notebook. These assignm
 - Pillow (PIL)
 - OpenCV
 
+---
 
 # Assignment 1: Basic Image Processing and Transformations
 
@@ -77,10 +78,11 @@ All assignments are implemented using Python and Jupyter Notebook. These assignm
 - Inverse Filtering Without Noise
 - Inverse Filtering With Noise
 
+---
 
 ## Repository Structure
 
-text
+```text
 Digital-Image-Processing/
 │
 ├── Assignment 1/
@@ -135,9 +137,9 @@ Install Python 3 and Jupyter Notebook.
 
 Install the required libraries using:
 
-bash
+```bash
 pip install numpy matplotlib pillow opencv-python jupyter
-
+```
 
 ## How to Run
 
@@ -163,4 +165,14 @@ Through these assignments, I learned:
 - Noise reduction using spatial filters.
 - Image restoration using inverse filtering.
 
+## Author
 
+**Name:** Your Name
+
+**Department:** Computer Science and Engineering (CSE)
+
+**Course:** Digital Image Processing (DIP)
+
+---
+
+This repository is created for academic learning and practical implementation of Digital Image Processing concepts.
